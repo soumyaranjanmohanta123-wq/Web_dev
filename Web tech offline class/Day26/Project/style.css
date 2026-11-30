@@ -23,7 +23,6 @@
     line-height: 80px;
     padding: 0 15px;
     text-transform: uppercase;
-    text-decoration-line: none;
     font-family: Arial, Helvetica, sans-serif;
     font-weight: bold;
     font-size: 13px;
@@ -50,13 +49,6 @@ header nav ul li a sup{
     background-color: rgb(226, 225, 225);
     display: inline-block;
 }
-#nav-search-box{
-    width:200px;
-    height: 60px;
-    border: none;
-    display: inline-block;
-    vertical-align: middle;
-}
 /* search image */
 nav div img{
     height: 20px;
@@ -68,6 +60,8 @@ nav div img{
     height:80%;
     width: 90%;
     font-size: 15px;
+    border: none;
+    display: inline-block;
     background-color: rgb(226, 225, 225);
     vertical-align: middle;
 }
@@ -84,7 +78,7 @@ header nav div button img{
 }
 header nav div button{
     height: 80px;
-    width: 65;
+    width: 65px;
     background-color: white;
     border: none;
     display: inline-block;
