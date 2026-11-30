@@ -1,0 +1,23 @@
+Unit in CSS
+============
+
+Types:
+    two types of units in css:
+
+Absolute: (Fixed Size)
+---------
+    1.Pixels: unit px
+        syntax: value px - pixel
+    2.centimeter : unit cm
+    3.milimeter : unit mm
+
+
+relative: dynamic(webpage size), parent
+---------------------------------------
+    1.% - with respect to parent(w can't use the % in height)
+    2.em - 1em = 16px
+    3.rem - works according to root element(if we use 2rem it equals to 2 times of the root)
+    4.vw - viewport width(it works wirh respect to percentage)
+    5.vh - viewport height (in height we have to use the vh)
+
+Homework:Practice all the units

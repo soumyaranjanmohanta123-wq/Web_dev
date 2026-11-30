@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <h1>CSS Text Properties Practice Assignment</h1>
+      <p class="subtitle">Student submission for all 30 tasks</p>
+    </header>
+
+    <nav>
+      <a href="#sec1">Section 1</a>
+      <a href="#sec2">Section 2</a>
+      <a href="#sec3">Section 3</a>
+      <span class="badge">Web Lab</span>
+    </nav>
+
+    <h2 id="sec1">Part 1: Color, Alignment, Case & Decoration</h2>
+
+    <p class="article-para">
+      This is a multi-line paragraph for testing dark slate text color,
+      justified alignment across lines, and a
+      <span class="misspelled">recieve</span> spelling example with a wavy amber
+      underline.
+    </p>
+    <p class="caption">Muted caption text using hex color #64748b.</p>
+
+    <p class="warning">Warning notice using rgb(180, 83, 9).</p>
+    <blockquote class="pull-quote">
+      Highlighted pull-quote using rgba(15, 118, 110, 0.85).
+    </blockquote>
+
+    <p class="user-info">Email: STUDENT@EXAMPLE.COM | Username: @LEARNER_01</p>
+    <p class="book-title">learning html and css fundamentals for beginners</p>
+
+    <p>
+      Old price: <span class="old-price">$50</span> New price: $25 |
+      <a href="#sec2">Sample Link</a>
+    </p>
+
+    <div dir="rtl" class="quote-start">RTL quote with text-align: start</div>
+    <div dir="rtl" class="quote-left">RTL quote with text-align: left</div>
+
+    <h3 class="banner-heading">Decorative Banner Heading</h3>
+
+    <h2 id="sec2">Part 2: Indentation, Wrapping & Letter Spacing</h2>
+
+    <p class="story-para">
+      This story paragraph starts with a 40px first-line indent to look like a
+      printed book opening.
+    </p>
+
+    <div class="essay">
+      <p>First paragraph stays flush left.</p>
+      <p>Second paragraph gets indented by 2.5em.</p>
+      <p>Third paragraph also gets indented by 2.5em.</p>
+    </div>
+
+    <ul class="bibliography">
+      <li>
+        Duckett, J. (2011). HTML and CSS: Design and Build Websites. Wiley.
+      </li>
+      <li>Robbins, J. N. (2018). Learning Web Design. O'Reilly Media.</li>
+    </ul>
+
+    <span class="status-badge">Active Status</span>
+
+    <div class="card-desc">
+      This narrow card description explicitly uses text-wrap: wrap so lines wrap
+      normally.
+    </div>
+
+    <div class="box-250">
+      <p class="wrap-text">
+        This sentence is inside a 250px box using text-wrap: wrap.
+      </p>
+      <p class="nowrap-text">
+        This sentence is inside a 250px box using text-wrap: nowrap.
+      </p>
+    </div>
+
+    <h3 class="section-heading">Uppercase Section Header</h3>
+    <div class="display-title">Tight Display Title Example</div>
+    <button class="btn">Hover Me</button>
+
+    <h2 id="sec3">Part 3: Word Spacing, Line Height & Text Shadows</h2>
+
+    <blockquote class="featured-quote">
+      Featured quote with wider word spacing.
+    </blockquote>
+    <div class="breadcrumb">Home / Assignments / CSS / Text</div>
+    <p class="tagline">Hero tagline with balanced word and letter spacing.</p>
+
+    <div class="tall-badge">44px Tall Badge</div>
+    <h3 class="shadow-heading">Heading with Blue Shadow</h3>
+    <div class="hero-text">White Hero Text Over Colored Banner</div>
+    <div class="neon-text">Neon Glow Effect Text</div>
+
+    <footer>
+      <p>Copyright 2026 Student Assignment</p>
+    </footer>
+  </body>
+</html>

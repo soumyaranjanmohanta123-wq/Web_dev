@@ -1,0 +1,187 @@
+/* Task 01 */
+    h1 {
+      color: navy;
+      line-height: 1.15; /* Task 26 */
+    }
+
+    h2 {
+      color: teal;
+    }
+
+    /* Task 02 & Task 25 */
+    p {
+      color: #1e293b;
+      line-height: 1.6;
+    }
+
+    .caption {
+      color: #64748b;
+    }
+
+    /* Task 03 */
+    .warning {
+      color: rgb(180, 83, 9);
+    }
+
+    .pull-quote {
+      color: rgba(15, 118, 110, 0.85);
+    }
+
+    /* Task 04 */
+    header,
+    .subtitle {
+      text-align: center;
+    }
+
+    footer {
+      text-align: end;
+    }
+
+    /* Task 05 */
+    .article-para {
+      text-align: justify;
+    }
+
+    /* Task 06 */
+    .quote-start {
+      text-align: start;
+    }
+
+    .quote-left {
+      text-align: left;
+    }
+
+    /* Task 07 */
+    nav a,
+    .badge {
+      text-transform: uppercase;
+    }
+
+    /* Task 08 */
+    .user-info {
+      text-transform: lowercase;
+    }
+
+    /* Task 09 */
+    .book-title {
+      text-transform: capitalize;
+    }
+
+    /* Task 10 */
+    a {
+      text-decoration: none;
+    }
+
+    .old-price {
+      text-decoration: line-through;
+    }
+
+    /* Task 11 */
+    .misspelled {
+      text-decoration: underline wavy #d97706;
+    }
+
+    /* Task 12 */
+    .banner-heading {
+      text-decoration: underline overline double #0f766e;
+    }
+
+    /* Task 13 */
+    .story-para {
+      text-indent: 40px;
+    }
+
+    /* Task 14 */
+    .essay p + p {
+      text-indent: 2.5em;
+    }
+
+    /* Task 15 */
+    .bibliography li {
+      padding-left: 30px;
+      text-indent: -30px;
+    }
+
+    /* Task 16 */
+    .status-badge {
+      text-wrap: nowrap;
+    }
+
+    /* Task 17 */
+    .card-desc {
+      text-wrap: wrap;
+    }
+
+    /* Task 18 */
+    .box-250 {
+      width: 250px;
+    }
+
+    .wrap-text {
+      text-wrap: wrap;
+    }
+
+    .nowrap-text {
+      text-wrap: nowrap;
+    }
+
+    /* Task 19 */
+    .section-heading {
+      text-transform: uppercase;
+      letter-spacing: 3px;
+    }
+
+    /* Task 20 */
+    .display-title {
+      letter-spacing: -1.5px;
+    }
+
+    /* Task 21 */
+    .btn {
+      letter-spacing: 0.5px;
+    }
+
+    .btn:hover {
+      letter-spacing: 2px;
+    }
+
+    /* Task 22 */
+    .featured-quote {
+      word-spacing: 8px;
+    }
+
+    /* Task 23 */
+    .breadcrumb {
+      word-spacing: -2px;
+    }
+
+    /* Task 24 */
+    .tagline {
+      word-spacing: 0.3em;
+      letter-spacing: 0.05em;
+    }
+
+    /* Task 27 */
+    .tall-badge {
+      height: 44px;
+      line-height: 44px;
+    }
+
+    /* Task 28 */
+    .shadow-heading {
+      text-shadow: 2px 2px 3px blue;
+    }
+
+    /* Task 29 */
+    .hero-text {
+      color: white;
+      background-color: teal;
+      text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.5);
+    }
+
+    /* Task 30 */
+    .neon-text {
+      color: white;
+      background-color: black;
+      text-shadow: 0 0 6px #38bdf8, 0 0 14px #0284c7;
+    }

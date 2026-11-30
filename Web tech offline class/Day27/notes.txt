@@ -20,14 +20,14 @@ type of font (format):
  two types:
     absolute:
     ---------------------------------------
-    px - pixels
+    1.px - pixels
 
 
     relative: dynamic(webpage size), parent
     ---------------------------------------
-    % - with respect to parent(w can't use the % in height)
-    em -
-    rem - works according to root element(if we use 2rem it equals to 2 times of the root)
-    vw - viewport width(it works like percentage)
-    vh - viewport height (in height we have to use the vh)
+    1.% - with respect to parent(w can't use the % in height)
+    2.em - 1em = 16px
+    3.rem - works according to root element(if we use 2rem it equals to 2 times of the root)
+    4.vw - viewport width(it works wirh respect to percentage)
+    5.vh - viewport height (in height we have to use the vh)
 
