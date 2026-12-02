@@ -1,0 +1,45 @@
+Box Model:
+===========
+box model is a fundamental concept in web design and development that describes how elements on a webpage are structured and how they interact with each other. It consists of four main components:
+
+1. Content: This is the innermost part of the box model, where the actual content of the element (text, images, etc.) is displayed.
+2. Padding: This is the space between the content and the border of the element. Padding can be used to create space inside the element, making it look less cramped.
+3. Border: This is the line that surrounds the padding and content of the element. Borders can be styled in various ways (solid, dashed, dotted, etc.) and can have different widths and colors.
+4. Margin: This is the outermost part of the box model, which creates space between the element and other elements on the page. Margins can be used to control the spacing between elements and can also be set to auto for centering elements.
+
+padding:
+---------
+there are four types of padding that can be applied to an element:
+1. Padding-top: This sets the padding on the top side of the element.
+2. Padding-right: This sets the padding on the right side of the element.
+3. Padding-bottom: This sets the padding on the bottom side of the element.
+4. Padding-left: This sets the padding on the left side of the element.
+
+Syntax for padding:
+padding: <top> <right> <bottom> <left>;
+
+margin:
+---------
+These are works like padding but it is used to create space outside the element. There are four types of margin that can be applied to an element:
+     -margin-top
+     -margin-right
+    -margin-bottom
+    -margin-left
+
+border poperties:
+
+border-width:
+border style: solid/dashed/dotted/double/groove
+border-color: red/blue/green
+border-radius: top-left/top-right/bottom-left/bottom-right
+
+
+
+Interview Questions:
+--------------------
+Border-collapse: this is used for tables to collapse the borders of adjacent cells into a single border.
+
+border-box/content-box: these are two different box-sizing properties that determine how the width and height of an element are calculated.
+
+    i. content-box: This is the default value for box-sizing. The width and height of the element are calculated based on the content area only, excluding padding and border.
+    ii. border-box: This value includes the padding and border in the width and height calculations, making it easier to manage the overall size of the element.

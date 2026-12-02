@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Model</title>
+    <style>
+        h1{
+            padding:50px;
+            border: 1px solid;
+            margin: 10px;
+            text-align: center;
+            background-color: rgb(217, 217, 231);
+        }
+        div{
+            height: 200px;
+            width: 200px;
+            background-color: beige;
+            border: 2px solid;
+            padding: 50px 100px;
+            margin: 0 auto;
+            border-radius: 20px;
+            box-sizing: content-box;
+        }
+        button{
+            padding: 10px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        #second-div{
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+    <h1>Demo Heading</h1>
+    <hr>
+    <div>
+
+    </div>
+    <br>
+    <div id="second-div">
+
+    </div>
+    <button>Send</button>
+</body>
+</html>
