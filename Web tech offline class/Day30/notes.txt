@@ -43,3 +43,48 @@ border-box/content-box: these are two different box-sizing properties that deter
 
     i. content-box: This is the default value for box-sizing. The width and height of the element are calculated based on the content area only, excluding padding and border.
     ii. border-box: This value includes the padding and border in the width and height calculations, making it easier to manage the overall size of the element.
+
+
+Margin Collapsing:
+==================
+
+Margin collapsing is a CSS behavior in which the vertical margins of certain block-level elements combine into a single margin instead of being added together.
+
+1. When does margin collapsing happen?
+   - Between adjacent sibling block elements: The bottom margin of the first element and the top margin of the next element can collapse.
+   - Between a parent and its first/last child: Their vertical margins can collapse if no border, padding, inline content, or clearance separates them.
+   - Empty block elements: Their own top and bottom margins can collapse if they have no content, height, padding, or border that separates them.
+
+2. How are collapsed margins calculated?
+   - Two positive margins: The larger margin is used (not their sum).
+     Example: 30px + 20px = 30px.
+   - Two negative margins: The more negative (larger absolute value) margin is used.
+     Example: -30px and -20px = -30px.
+   - One positive and one negative margin: They are added together.
+     Example: 30px + (-10px) = 20px.
+
+3. Important points:
+   - Margin collapsing applies to vertical margins (top and bottom), not horizontal margins (left and right).
+   - It applies to normal block flow; flex and grid items do not collapse margins with each other.
+   - Floated and absolutely positioned elements do not participate in normal margin collapsing.
+   - A new Block Formatting Context (BFC) prevents a parent's margins from collapsing with its children. Common ways to create a BFC include overflow: hidden/auto (when applicable), display: flow-root, and a float.
+   - Adding a border or padding between a parent and child also prevents their margins from collapsing.
+
+4. Example:
+   .box1 {
+       margin-bottom: 30px;
+   }
+
+   .box2 {
+       margin-top: 20px;
+   }
+
+   The vertical gap between the two sibling boxes is 30px, not 50px, because the margins collapse and the larger positive margin wins.
+
+5. How to prevent margin collapsing:
+   - Add a border or padding between the parent and child.
+   - Create a new Block Formatting Context using display: flow-root.
+   - Use a flexbox or grid layout when appropriate.
+
+Interview Tip:
+Margin collapsing combines certain vertical margins in normal block layout. Positive margins do not simply add together; the larger one wins. Remember that negative margins follow different calculation rules.
