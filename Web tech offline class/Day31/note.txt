@@ -1,0 +1,23 @@
+Background Properties:
+----------------------
+
+    background-color: Sets the background color of an element.
+        syntax: background-color: color;
+
+    background-image: Sets the background image of an element.
+        syntax: background-image: url('image.jpg');
+
+    background-repeat: Specifies if/how a background image will be repeated.
+        syntax: background-repeat: repeat | no-repeat | repeat-x | repeat-y;
+
+    background-position: Sets the starting position of a background image.
+        syntax: background-position: x y;
+
+    background-size: Specifies the size of the background image.
+        syntax: background-size: auto | cover | contain;
+
+    background-attachment: Sets whether a background image scrolls with the rest of the page or is fixed.
+        syntax: background-attachment: scroll | fixed | local;
+    
+    background-origin: Specifies the positioning area of the background image.
+        syntax: background-origin: padding-box | border-box | content-box;

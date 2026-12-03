@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background Properties</title>
+    <style>
+        h1{
+            background-color: beige;
+        }
+        div{
+            height: 500px;
+            width: 500px;
+        }
+        body{
+            
+            background-image: url("https://i.pinimg.com/736x/ac/bb/11/acbb11b436a2376fa25c879ec31baae2.jpg");
+            background-repeat: no-repeat;
+            /* values : repet /no-repeat / repeat-x / repeat-y */
+            background-size: cover;
+            /* values : cover / contain / auto */
+            background-position: center;
+            /* value : center / top / bottom / left / right */
+            /* we can write multiple background images by using comma separated values. like  background-position: top right */
+        }
+        div{
+            background-image: url("https://i.pinimg.com/736x/ac/bb/11/acbb11b436a2376fa25c879ec31baae2.jpg");
+            background-repeat: no-repeat;
+            background-size: contain;
+            background-position: top right;
+            background-color: rgba(154, 88, 88, 0.5);
+            background-blend-mode: overlay;
+        }
+    </style>
+</head>
+<body>
+    <h1>Background Properties</h1>
+    <hr>
+    <div></div>
+</body>
+</html>
