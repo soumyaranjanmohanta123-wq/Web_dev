@@ -1,0 +1,187 @@
+CSS POSITION PROPERTY
+=====================
+
+The CSS position property specifies how an HTML element is positioned in a document. It determines how an element is placed and how it interacts with other elements.
+
+Syntax:
+    selector {
+        position: static | relative | absolute | fixed | sticky;
+    }
+
+1. STATIC
+---------
+- Default position value for every HTML element.
+- Element follows the normal document flow.
+- top, right, bottom and left properties do not affect a statically positioned element.
+- No special positioning is applied.
+
+Example:
+    .box {
+        position: static;
+    }
+
+2. RELATIVE
+----------
+- Element remains in the normal document flow.
+- Can be shifted from its original position using top, right, bottom or left.
+- The original space occupied by the element is preserved.
+- Often used as the positioning reference for an absolutely positioned child.
+
+Example:
+    .parent {
+        position: relative;
+    }
+
+    .box {
+        position: relative;
+        top: 20px;
+        left: 30px;
+    }
+
+3. ABSOLUTE
+-----------
+- Element is removed from the normal document flow.
+- It does not reserve its original space; following elements can occupy that space.
+- It is positioned relative to its nearest positioned ancestor (an ancestor whose position is not static).
+- If no positioned ancestor exists, it is positioned relative to the initial containing block (usually the viewport).
+
+Example:
+    .parent {
+        position: relative;
+        width: 300px;
+        height: 200px;
+    }
+
+    .child {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+    }
+
+4. FIXED
+--------
+- Element is removed from the normal document flow.
+- It is generally positioned relative to the viewport.
+- It stays in the same viewport position while the page is scrolled.
+- Commonly used for fixed navigation bars or floating buttons.
+- Note: Certain ancestors with properties such as transform can establish the containing block for a fixed element.
+
+Example:
+    .navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+    }
+
+5. STICKY
+---------
+- Element behaves like a relatively positioned element until a scroll threshold is reached.
+- It then sticks to the specified offset within its scrolling container.
+- It remains in the normal document flow and keeps its original space.
+- At least one inset value such as top, right, bottom or left must be specified for the intended sticky behavior.
+- Sticky positioning is constrained by its containing block and scrolling container.
+
+Example:
+    .heading {
+        position: sticky;
+        top: 0;
+    }
+
+POSITIONING PROPERTIES
+=====================
+
+These properties control the offset of a positioned element:
+
+- top: Sets the distance from the top reference edge.
+- right: Sets the distance from the right reference edge.
+- bottom: Sets the distance from the bottom reference edge.
+- left: Sets the distance from the left reference edge.
+- z-index: Controls the stacking order of overlapping elements.
+
+Example:
+    .box {
+        position: absolute;
+        top: 20px;
+        left: 40px;
+        z-index: 2;
+    }
+
+Z-INDEX
+=======
+- z-index controls which positioned element appears in front when elements overlap.
+- A higher stack level generally appears in front of a lower stack level within the same stacking context.
+- z-index works with positioned elements and also applies to certain flex and grid items.
+- Stacking contexts can affect how z-index values interact; a child cannot escape its parent's stacking context.
+
+Example:
+    .box1 {
+        position: absolute;
+        z-index: 1;
+    }
+
+    .box2 {
+        position: absolute;
+        z-index: 2;
+    }
+
+    Here, box2 appears above box1 if both belong to the same stacking context.
+
+COMPARISON OF POSITION VALUES
+=============================
+
+1. static:
+   - Normal document flow.
+   - Offset properties do not apply.
+
+2. relative:
+   - Remains in normal flow.
+   - Moves relative to its original position.
+   - Original space is preserved.
+
+3. absolute:
+   - Removed from normal flow.
+   - Positioned relative to the nearest positioned ancestor.
+
+4. fixed:
+   - Removed from normal flow.
+   - Usually positioned relative to the viewport.
+   - Stays in place during scrolling.
+
+5. sticky:
+   - Remains in normal flow.
+   - Switches between relative-like and stuck behavior while scrolling.
+
+INTERVIEW QUESTIONS
+===================
+
+Q1. What is the default value of the CSS position property?
+Answer: static.
+
+Q2. What is the difference between relative and absolute positioning?
+Answer: A relatively positioned element stays in normal flow and keeps its original space. An absolutely positioned element is removed from normal flow and does not reserve its original space.
+
+Q3. What is the difference between fixed and sticky positioning?
+Answer: A fixed element is generally positioned relative to the viewport and stays there while scrolling. A sticky element remains in normal flow and sticks only after reaching its specified scroll offset, within its container.
+
+Q4. What is the reference point of an absolutely positioned element?
+Answer: Its nearest positioned ancestor. If none exists, it uses the initial containing block.
+
+Q5. Does z-index work on every element?
+Answer: z-index applies to positioned elements and certain flex or grid items. Stacking contexts also affect the result.
+
+Q6. Why does position: sticky sometimes not work?
+Answer:
+- No inset value (such as top: 0) has been specified.
+- The element has no scroll range in its container.
+- An ancestor's overflow or scrolling behavior changes the relevant scroll container.
+- The sticky element is constrained by its containing block.
+
+INTERVIEW TIP
+=============
+Remember these key differences:
+- relative: moves from its original position; space remains reserved.
+- absolute: removed from normal flow; uses the nearest positioned ancestor.
+- fixed: stays at a viewport position while scrolling in the usual case.
+- sticky: scrolls normally until it reaches its specified offset, then sticks.
+- z-index: controls stacking order within stacking contexts.
