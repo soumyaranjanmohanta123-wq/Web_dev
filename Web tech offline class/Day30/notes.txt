@@ -88,3 +88,68 @@ Margin collapsing is a CSS behavior in which the vertical margins of certain blo
 
 Interview Tip:
 Margin collapsing combines certain vertical margins in normal block layout. Positive margins do not simply add together; the larger one wins. Remember that negative margins follow different calculation rules.
+
+Box-sizing Property:
+====================
+
+The CSS box-sizing property controls how the total width and height of an element are calculated.
+
+Syntax:
+    box-sizing: content-box | border-box;
+
+1. content-box (default):
+   - The width and height apply only to the content area.
+   - Padding and border are added outside the specified width and height.
+   - Total width = width + left/right padding + left/right border.
+   - Total height = height + top/bottom padding + top/bottom border.
+
+   Example:
+   .box {
+       width: 200px;
+       padding: 20px;
+       border: 5px solid black;
+       box-sizing: content-box;
+   }
+   Total width = 200 + 20 + 20 + 5 + 5 = 250px.
+
+2. border-box:
+   - The specified width and height include the content, padding, and border.
+   - Padding and border are included inside the declared dimensions.
+   - The content area becomes smaller when padding or border is added.
+   - This makes layouts easier to size and prevents padding and borders from unexpectedly increasing an element's outer dimensions.
+
+   Example:
+   .box {
+       width: 200px;
+       padding: 20px;
+       border: 5px solid black;
+       box-sizing: border-box;
+   }
+   Total width = 200px. Content width = 150px.
+
+3. Other box-sizing values:
+   - inherit: Takes the box-sizing value from the parent element.
+   - initial: Resets the property to its initial value (content-box).
+   - unset: Acts as inherit for inherited properties and initial for non-inherited properties. Since box-sizing is not inherited, unset resets it to content-box.
+
+4. Common best practice:
+   Apply border-box to all elements so padding and borders are included in the declared dimensions.
+
+   *,
+   *::before,
+   *::after {
+       box-sizing: border-box;
+   }
+
+5. Difference between content-box and border-box:
+
+   content-box:
+   - Declared width/height = content area only.
+   - Padding and border increase the final outer size.
+
+   border-box:
+   - Declared width/height = content + padding + border.
+   - Final outer size stays equal to the declared width/height.
+
+Interview Tip:
+Use box-sizing: border-box for predictable element sizing. Remember that margin is not included in either box-sizing calculation.
