@@ -1,7 +1,7 @@
 Background Properties:
 ----------------------
 
-    background-color: Sets the background color of an element.
+    background-color: Sets the background color of an element.(rgb,rgba,hsl,hsla,hex)
         syntax: background-color: color;
 
     background-image: Sets the background image of an element.
@@ -10,11 +10,15 @@ Background Properties:
     background-repeat: Specifies if/how a background image will be repeated.
         syntax: background-repeat: repeat | no-repeat | repeat-x | repeat-y;
 
+    background-size: Specifies the size of the background image.
+        syntax: background-size: auto | cover | contain | px;
+            -cover: The background image will cover the entire element, possibly cropping the image.
+            -contain: The background image will be scaled to fit the element, maintaining its aspect ratio.
+
     background-position: Sets the starting position of a background image.
         syntax: background-position: x y;
-
-    background-size: Specifies the size of the background image.
-        syntax: background-size: auto | cover | contain;
+            -in combination with background-size: cover, the image will be centered and cropped to fit the element.
+             ex: top left, center center, bottom right, 50% 50%, 10px 20px;
 
     background-attachment: Sets whether a background image scrolls with the rest of the page or is fixed.
         syntax: background-attachment: scroll | fixed | local;
