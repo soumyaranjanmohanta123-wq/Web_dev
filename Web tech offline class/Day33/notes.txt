@@ -1,0 +1,39 @@
+Gradient in css:
+-----------------
+there are three types of gradients in CSS:
+
+1.linear Gradient
+2.radial Gradient
+3.conic Gradient
+
+linear Gradient:
+-----------------
+syntax:
+background: linear-gradient(direction, color-stop1, color-stop2, ...);
+
+    direction: It can be specified in degrees (e.g., 45deg), or using keywords (e.g., to right, to left, to top, to bottom).
+                we can use the position of the color stops to create a gradient effect.(e.g. to right, to left, to top, to bottom, 45deg, 90deg, etc.)
+
+radial Gradient:
+-----------------
+syntax:
+background: radial-gradient(shape size, color-stop1, color-stop2, ...);
+
+    shape: It can be either 'circle' or 'ellipse'.
+    size: It can be specified using keywords
+        -cloest-side: The gradient will extend to the closest side of the container.
+        -farthest-side: The gradient will extend to the farthest side of the container.
+        -closest-corner: The gradient will extend to the closest corner of the container.
+        -farthest-corner: The gradient will extend to the farthest corner of the container.
+
+    position: It can be specified using keywords:
+        -center
+        -top
+        -bottom
+        -left
+        -right
+    -we can also use percentage values to specify the position of the gradient.
+        e.g. 50% 50% (center), 0% 0% (top left), 100% 100% (bottom right), etc.
+
+        
+    deafault shape is ellipse and default size is farthest-corner and center

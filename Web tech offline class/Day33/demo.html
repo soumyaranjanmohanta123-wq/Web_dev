@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Black Hole - Radial Gradient</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            margin: 0;
+            display: grid;
+            place-content: center;
+            gap: 1.5rem;
+            overflow: hidden;
+            color: #f5f5f5;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: radial-gradient(ellipse at center, #171322 0%, #08070d 55%, #020204 100%);
+        }
+
+        h2 {
+            margin: 0;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+        }
+
+        .black-hole {
+            width: min(72vw, 360px);
+            aspect-ratio: 1;
+            border-radius: 50%;
+            background:
+                radial-gradient(circle, #000 0 23%, transparent 24%),
+                radial-gradient(ellipse, transparent 29%, #fff2a1 31%, #ffb52e 34%, #ff5a16 38%, #a32218 42%, #35101c 47%, transparent 68%);
+            filter: drop-shadow(0 0 28px #ff5a1670);
+        }
+    </style>
+</head>
+<body>
+    <h2>Radial Gradient</h2>
+    <div class="black-hole" role="img" aria-label="Black hole surrounded by a glowing accretion ring"></div>
+</body>
+</html>
