@@ -35,5 +35,37 @@ background: radial-gradient(shape size, color-stop1, color-stop2, ...);
     -we can also use percentage values to specify the position of the gradient.
         e.g. 50% 50% (center), 0% 0% (top left), 100% 100% (bottom right), etc.
 
-        
     deafault shape is ellipse and default size is farthest-corner and center
+
+conic Gradient:
+-----------------
+syntax:
+background: conic-gradient(from angle at position, color-stop1, color-stop2, ...);
+
+    angle: It must be specified with a unit, such as:
+        -degrees (e.g., 45deg)
+        -turns (e.g., 0.25turn)
+        -radians (e.g., 1.57rad)
+        -gradians (e.g., 50grad)
+    -keywords like "to right" or "to top" do NOT work in conic-gradient (only in linear-gradient).
+
+    position: It can be specified using keywords:
+        -center
+        -top
+        -bottom
+        -left
+        -right
+    -we can also use percentage values to specify the position of the gradient.
+        e.g. 50% 50% (center), 0% 0% (top left), 100% 100% (bottom right), etc.
+    -we can also use length values (e.g., 100px 50px).
+
+    color stops: can be written as angles or percentages
+        e.g. conic-gradient(red 0deg, yellow 120deg, green 240deg, red 360deg)
+        e.g. conic-gradient(red 0%, yellow 33%, green 66%, red 100%)
+
+    default angle is 0deg (starts at the top, goes clockwise) and default position is center
+    both "from angle" and "at position" are optional
+
+
+    HOMEWORK:
+        1.repeating colors and color stops in gradients
