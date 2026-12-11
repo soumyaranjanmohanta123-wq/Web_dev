@@ -15,6 +15,22 @@
             width: 400px;
             background-image: radial-gradient(circle closest-side at 50% 50%, rgb(0, 0, 255) 10%, transparent); 
         }
+
+        /* second flag */
+        #parent{
+            height: 200px;
+            width: 400px;
+            background-image: linear-gradient(to bottom, orange,white,green);
+        }
+        #child{
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+            background-image: repeating-conic-gradient(blue 10%, white 20%);
+            position: relative;
+            top: 75px;
+            left: 175px;
+        }
     </style>
 </head>
 <body>
@@ -23,6 +39,10 @@
     <div id="a">
         <div id="b">
         </div>
+    </div>
+    <br>
+    <div id="parent">
+        <div id="child"></div>
     </div>
 </body>
 </html>
