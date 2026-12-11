@@ -1,0 +1,9 @@
+Homework: repeating gradients
+
+Positions in css:
+=================
+-static
+-relative
+-absolute
+-fixed
+-sticky
