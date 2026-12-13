@@ -1,0 +1,28 @@
+Homework: 
+=========
+1.repeating gradients
+2.making triangle and circle using css(we can do that using border properties)
+
+
+Positions in css:
+=================
+-static
+-relative
+-absolute
+-fixed
+-sticky
+
+static: The default position value. Elements are positioned according to the normal flow of the document.
+ example: <div style="position: static;">This is a static element.</div>
+
+relative: The element is positioned relative to its normal position. You can use the top, right, bottom, and left properties to adjust its position.
+ example: <div style="position: relative; top: 10px; left: 20px;">This is a relative element.</div>
+
+absolute: The element is positioned relative to its nearest positioned ancestor (not static). If there is no such ancestor, it will be positioned relative to the initial containing block (usually the viewport).
+ example: <div style="position: absolute; top: 50px; left: 100px;">This is an absolute element.</div>
+
+fixed: The element is positioned relative to the viewport, which means it stays in the same place even when the page is scrolled. It is removed from the normal document flow.
+ example: <div style="position: fixed; top: 0; left: 0;">This is a fixed element.</div>
+
+sticky: The element is positioned based on the user's scroll position. It toggles between relative and fixed, depending on the scroll position. It is treated as relative until it crosses a specified threshold, at which point it becomes fixed.
+ example: <div style="position: sticky; top: 10px;">This is a sticky element.</div>
