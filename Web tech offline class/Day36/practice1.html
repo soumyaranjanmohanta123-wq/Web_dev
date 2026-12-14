@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            border: 1px solid black;
+            margin: 10px;
+            height: 150px;
+            width: 200px;
+        }
+        .box1{
+            background-color: rgb(200, 63, 63);
+            position: static;
+        }
+        .box2{
+            position: relative;
+            top: 50px;
+            left: 60px;
+            background-color: beige;
+        }
+        .box3{
+            position: absolute;
+            top: 200px;
+            right: 250px;
+            background-color: rgb(81, 230, 227);
+        }
+        .box4{
+            position: fixed;
+            background-color: rgb(77, 77, 168);
+        }
+    </style>
+</head>
+<body>
+    <div class="box1">Box1</div>
+    <!-- static means it default position -->
+    <div class="box2">Box2</div>
+    <!-- relative occupy the original position -->
+    <div class="box3">Box3</div>
+    <!-- absolute doesn't occupy the original place -->
+    <!-- it doesn't hold any place in dom its overlap -->
+    <div class="box4">Box 4</div>
+</body>
+</html>

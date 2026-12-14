@@ -1,0 +1,3 @@
+Relative position:
+-the original place id occupied
+-we can use the one property from 
