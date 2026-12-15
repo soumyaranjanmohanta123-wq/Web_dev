@@ -1,0 +1,45 @@
+Display properties:
+--------------------
+1.none
+2.inline
+3.block
+4.inline-block
+5.flex(only pass on parent)
+6.grid(only pass on parent)
+
+none:
+with the none the div is not display from the viewport and the other element cover its position.
+
+inline:
+it converts the block lebel into inline element
+
+block:
+it converts the inline into block label element
+
+inline-block:
+it alows both the inline and block label properties
+
+
+flex:
+in css we called the x axis as main axis(horizontal) & y as cross axis(verical axis)
+
+    -flex-direction: row(default)/column/reverse/col-reverse
+
+    -flex-wrap:nowrap(default)/wrap/wrapreverse
+        nowrap:place as default
+        wrap: it place all elements in one line
+        wrap reverse: place right to left
+
+    -justify-content:start/end/space-between/space-evenly/space-around/center
+    (it works on main axis)
+        start: place all elements in start
+        end: place all elements in end
+        space-between: gives gaps/space between the elements(the side elements stick to the parent)
+        space-evenly: give space between the elements are same(in include the space to the parent and between the elements)
+        space-around: it gives space in left and right with respect to parent(doubt)--------------------
+    
+    -align-items: same properties as justify but it works on cross axis
+
+    -align-content:baseline/streach
+        baseline: align all the align with respect to center of the all elements
+        strach: it tries to streach all the elements with same size with respect to the biggest element
