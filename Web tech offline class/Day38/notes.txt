@@ -1,0 +1,11 @@
+flex properties on child:
+=========================
+
+    -flex-grow:
+    -flex-shirnk:
+    -flex-basis: auto/px (width)
+    -align-self: start/end/center
+    -flex: g s b (short-hand property)
+
+
+    -order:

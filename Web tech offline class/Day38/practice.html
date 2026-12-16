@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #parent{
+            display: flex;
+            height: 97.5vh;
+            width: 100%;
+            background-color: skyblue;
+            flex-direction: row;
+            flex-wrap: wrap;
+            gap: 10px;
+
+            
+        }
+        .child{
+            height: 200px;
+            width: 200px;
+            background-color: rgb(210, 147, 102);
+            border: 1px solid black;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* align items is used for single row & for we can use align-content property */
+            flex-shrink: 5;
+
+        }
+        #box10{
+            flex-grow: 1;
+        }
+        #box9{
+            flex-grow: 1;
+        }
+        #box1{
+            flex-shrink: 1;
+            flex-basis: 300px;
+            order: 0;
+        }
+    </style>
+</head>
+<body>
+    <div id="parent">
+        <div id="box1" class="child">Child 1</div>
+        <div id="box2" class="child">Child 2</div>
+        <div id="box3" class="child">Child 3</div>
+        <div id="box4" class="child">Child 4</div>
+        <div id="box5" class="child">Child 5</div>
+        <div id="box6" class="child">Child 6</div>
+        <div id="box7" class="child">Child 7</div>
+        <div id="box8" class="child">Child 8</div>
+        <div id="box9" class="child">Child 9</div>
+        <div id="box10" class="child">Child 10</div>
+    </div>
+</body>
+</html>

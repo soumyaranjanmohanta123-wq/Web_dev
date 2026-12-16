@@ -43,3 +43,5 @@ in css we called the x axis as main axis(horizontal) & y as cross axis(verical a
     -align-content:baseline/streach
         baseline: align all the align with respect to center of the all elements
         strach: it tries to streach all the elements with same size with respect to the biggest element
+
+    -gap:we need to pass two properties(row & colomn)
