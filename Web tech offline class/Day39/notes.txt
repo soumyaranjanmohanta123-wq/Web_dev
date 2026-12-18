@@ -3,7 +3,7 @@ Css Grid:
 
 properties:
 ----------
-    -grid-template-column:it used to define the colomn
+    -grid-template-columns:it used to define the column
     -grid-template-rows:it used to define the column
     -gap: it is a shorthand properties to input the rows and columns
     -row-gap: gaps for row

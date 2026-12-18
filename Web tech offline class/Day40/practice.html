@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fraction in grid</title>
+    <style>
+        #parent{
+            height: 97.5vh;
+            width: 99%;
+            background-color: skyblue;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 100px 50% 1fr;
+        }
+        #nav{
+            background-color: blue;
+            height: 80%;
+            width: 90%;
+            justify-content: center;
+        }
+    </style>
+</head>
+<body>
+    <div id="parent">
+        <div id="nav"></div>
+        <div id="first_section"></div>
+        <div id="second_section">
+            <div id="first"></div>
+            <div id="second"></div>
+            <div id="third"></div>
+            <div id="fourth"></div>
+        </div>
+        <div id="third section"></div>
+        <div id="footer_section"></div>
+
+    </div>
+</body>
+</html>

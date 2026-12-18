@@ -1,0 +1,21 @@
+fr unit in grid
+================
+fr: fraction
+
+
+
+homework:
+-check photo gallary for the task
+-complete the fr notes with example
+
+search these properties:
+============
+transform transform can't directly change the dimentions, we have a triger point like hover
+    :hover- triger
+    :transition : it works only once
+    :animation : code work repeatedly
+
+translate: x y
+rotate: x y
+scale: x y
+skew: x y
