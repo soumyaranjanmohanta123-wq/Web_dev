@@ -1,0 +1,34 @@
+Css Grid:
+=========
+
+properties:
+----------
+    -grid-template-column:it used to define the colomn
+    -grid-template-rows:it used to define the column
+    -gap: it is a shorthand properties to input the rows and columns
+    -row-gap: gaps for row
+    -column-gap: gaps for column
+
+
+    repeat function in grid:
+    -------------------------
+    we can pass this as the value in the template
+     syntax: repeat(3,200px)
+
+    note:these properties are for the parent
+
+grid-child: 
+===========
+    -shorthand properties.
+        grid-row: s/e;
+        grid-column:s/e;
+        
+        span: wecan use the span to eliminate one value in shorthand properties
+    
+    -shorthand property of grid:
+        grid-area: rst/cst/re/cole
+
+            rst: row starting point
+            cst: column starting point
+            re: rows starting point
+            cole: cols ending point

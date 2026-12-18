@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid</title>
+    <style>
+        .parent{
+            width: 900px;
+            height: 600px;
+            background-color: rgb(104, 104, 182);
+            display: grid;
+            grid-template-columns: 300px 270px 100px 200px;
+            grid-template-rows: 100px 160px 100px 100px 100px;
+            row-gap: 10px;
+            column-gap: 10px;
+        }
+        #second{
+            height: 600px;
+            width: 900px;
+            background-color: rgb(80, 149, 149);
+            display: grid;
+            grid-template-columns: 300px 300px 300px;
+            grid-template-rows: 100px 200px 100px;
+        }
+        #box1{
+            grid-column-start: 2;
+            grid-column-end: 3;
+            /* when we pass only column all the items are shifted */
+            grid-row-start: 3;
+            grid-row-end: 4;
+            /* when we pass both the rows and columns the targeted box is shift */
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+
+    </div>
+    <div id="second">
+        <!-- in grid the elements are automatically place inside the grid structure -->
+        <div id="box1">Box1</div>
+        <div id="box2">Box2</div>
+        <div id="box3">Box3</div>
+        <div id="box4">Box4</div>
+        <div id="box5">Box5</div>
+    </div>
+</body>
+</html>
