@@ -2,7 +2,6 @@ Transform:
 ==========
 note: origin is the center of the element.
 
-
 1.translate(): we mave move the element
     -translate x
     -translate y
@@ -16,3 +15,22 @@ note: origin is the center of the element.
 4.rotate():
     -rotate x()
     -rotate y()
+
+
+Transition properties:
+======================
+transition works with trigger property
+
+syntax:
+    -propertyname : the name of the property like"transition"
+    -transition duration : in-sec (the time duration that the transformation take)
+    -transition delay : in-sec (how much it works after the action)
+
+    -timig-function:
+        -ease-in:
+        -ease-out:
+        -linear: it works in same motion
+        -ease-in-out:
+
+homework:
+add transform and transition on previous grid homework
