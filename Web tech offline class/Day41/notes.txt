@@ -1,0 +1,18 @@
+Transform:
+==========
+note: origin is the center of the element.
+
+
+1.translate(): we mave move the element
+    -translate x
+    -translate y
+
+2.skew():
+    -skew x
+    -skew y
+
+3.scale():
+
+4.rotate():
+    -rotate x()
+    -rotate y()
