@@ -1,0 +1,12 @@
+Animation:
+===========
+-animation name
+-animation-property
+-animation-duration val s/ms
+-animation-delay val s/ms
+-timing- ease-in, ease-out, linear, ease-in-out
+-iteration: numeric /infinite
+-animation-direction:
+    -reverse: it starts the animation from the animated starte to initial state
+    -alter: it starts from initial to the animated
+    -reverse

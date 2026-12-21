@@ -31,6 +31,7 @@ syntax:
         -ease-out:
         -linear: it works in same motion
         -ease-in-out:
+        -curve(advance.)
 
 homework:
 add transform and transition on previous grid homework

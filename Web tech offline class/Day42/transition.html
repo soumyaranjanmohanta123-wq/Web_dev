@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box1{
+            height: 200px;
+            width: 200px;
+            animation: circle 4s linear infinite alternate;
+        }
+        @keyframes circle{
+            from{
+                height: 400px;
+                width: 400px;
+                /* we can overwrite the properties if we alread have the properties */
+                background-color: gray;
+            }
+            to{
+                border-radius: 50%;
+                background-color: purple;
+            }
+        }
+        @keyframes charge{
+            0%{
+                background-color: rgb(238, 0, 0);
+                height: 200px;
+                width: 200px;
+            }
+            10%{
+                background-color: pink;
+                height: 300px;
+                width: 100px;
+            }
+            20%{
+                background-color: purple;
+                height: 100px;
+                width: 300px;
+            }
+        }
+        #box{
+            animation: charge 5s linear infinite alternate-reverse;
+        }
+        #box1:hover{
+            animation-play-state: paused;
+        }
+    </style>
+</head>
+<body>
+    <div id="box1"></div>
+    <div id="box"></div>
+
+</body>
+</html>

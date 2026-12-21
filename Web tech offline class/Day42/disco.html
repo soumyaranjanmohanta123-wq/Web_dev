@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Mayur Sir</title>
+    <style>
+        body {
+            min-height: 100vh;
+            margin: 0;
+            overflow: hidden;
+            background: #090014;
+        }
+
+        .sky {
+            position: relative;
+            min-height: 100vh;
+        }
+
+        .birthday-message {
+            position: absolute;
+            top: 8%;
+            left: 50%;
+            z-index: 1;
+            margin: 0;
+            transform: translateX(-50%);
+            color: #fff;
+            font: bold clamp(2rem, 7vw, 5rem) Arial, sans-serif;
+            text-align: center;
+            text-shadow: 0 0 10px #ff006e, 0 0 25px #8338ec;
+            animation: title-glow 2s ease-in-out infinite alternate;
+        }
+
+        .balloon {
+            position: absolute;
+            bottom: -220px;
+            width: 90px;
+            height: 110px;
+            border-radius: 50% 50% 45% 45%;
+            display: grid;
+            place-items: center;
+            color: white;
+            font: bold 20px Arial, sans-serif;
+            text-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+            animation-name: fly;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+        }
+
+        .balloon-one {
+            left: 8%;
+            background: #ff006e;
+            box-shadow: inset -12px -12px 20px rgba(0, 0, 0, 0.18), 0 0 25px #ff006e;
+            animation-duration: 12s;
+            animation-delay: -2s;
+        }
+
+        .balloon-two {
+            left: 28%;
+            background: #ffbe0b;
+            box-shadow: inset -12px -12px 20px rgba(0, 0, 0, 0.18), 0 0 25px #ffbe0b;
+            animation-duration: 15s;
+            animation-delay: -9s;
+        }
+
+        .balloon-three {
+            left: 48%;
+            background: #3a86ff;
+            box-shadow: inset -12px -12px 20px rgba(0, 0, 0, 0.18), 0 0 25px #3a86ff;
+            animation-duration: 13s;
+            animation-delay: -5s;
+        }
+
+        .balloon-four {
+            left: 68%;
+            background: #8338ec;
+            box-shadow: inset -12px -12px 20px rgba(0, 0, 0, 0.18), 0 0 25px #8338ec;
+            animation-duration: 16s;
+            animation-delay: -12s;
+        }
+
+        .balloon-five {
+            left: 86%;
+            background: #00c9a7;
+            box-shadow: inset -12px -12px 20px rgba(0, 0, 0, 0.18), 0 0 25px #00c9a7;
+            animation-duration: 14s;
+            animation-delay: -7s;
+        }
+
+        .balloon::before {
+            content: "";
+            position: absolute;
+            bottom: -14px;
+            width: 22px;
+            height: 18px;
+            clip-path: polygon(50% 0%, 100% 100%, 0% 100%);
+        }
+
+        .balloon-one::before {
+            background: #ff006e;
+        }
+
+        .balloon-two::before {
+            background: #ffbe0b;
+        }
+
+        .balloon-three::before {
+            background: #3a86ff;
+        }
+
+        .balloon-four::before {
+            background: #8338ec;
+        }
+
+        .balloon-five::before {
+            background: #00c9a7;
+        }
+
+        .balloon::after {
+            content: "";
+            position: absolute;
+            top: 109px;
+            width: 2px;
+            height: 90px;
+            background: rgba(255, 255, 255, 0.65);
+            transform-origin: top;
+            animation: string-sway 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes fly {
+            0% {
+                transform: translate(0, 0) rotate(-4deg);
+            }
+            25% {
+                transform: translate(35px, -30vh) rotate(5deg);
+            }
+            50% {
+                transform: translate(-25px, -60vh) rotate(-5deg);
+            }
+            75% {
+                transform: translate(30px, -90vh) rotate(4deg);
+            }
+            100% {
+                transform: translate(0, -130vh) rotate(-4deg);
+            }
+        }
+
+        @keyframes string-sway {
+            from {
+                transform: rotate(-8deg);
+            }
+            to {
+                transform: rotate(8deg);
+            }
+        }
+
+        @keyframes title-glow {
+            from {
+                transform: translateX(-50%) scale(1);
+            }
+            to {
+                transform: translateX(-50%) scale(1.05);
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="sky">
+        <h1 class="birthday-message">Happy Birthday Mayur Sir!</h1>
+        <div class="balloon balloon-one">HAPPY</div>
+        <div class="balloon balloon-two">BIRTHDAY</div>
+        <div class="balloon balloon-three">MAYUR</div>
+        <div class="balloon balloon-four">SIR</div>
+        <div class="balloon balloon-five">!</div>
+    </main>
+</body>
+</html>
