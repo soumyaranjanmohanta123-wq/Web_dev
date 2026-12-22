@@ -1,0 +1,31 @@
+translators in tebtech are called engines
+    -ui engine(rending engine)
+    -javascript engine
+
+javascript:
+    -browser side scripting
+    -server side scripting
+
+    Engine names:
+        -chrome: v8 engine (develped by google)
+        -edge: v8 engine (previously used the chakra engine)
+        -safari : livescript
+        -brave : v8 engine
+        -opera : v8 engine
+        -yahoo : v8 engine
+        -firefox: spidermonkey
+
+-version of javascript is ES6
+-Echmascript is the other name of the javascript
+-in release in 1995, and developed by Brendan Eich
+
+-when we comnine it with desktop it form electron.js
+-with backand node.js
+-with database mongodb
+-with frontend react.js
+-with services express.js
+-with strict typescript
+
+homework:
+    -features of js
+    -diference between programing language and scripting language
